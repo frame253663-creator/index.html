@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="อัตราค่าบริการทำความสะอาดรองเท้าและกระเป๋า เติบ Sneaker & Cleaning ศูนย์ดูแลสุขอนามัยรองเท้าครบวงจร">
+    <title>เติบ Sneaker & Cleaning - Price List</title>
+    <!-- โหลด Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- โหลด Font Kanit จาก Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- โหลด FontAwesome สำหรับไอคอน -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: #e5e7eb;
+        }
+        .bg-main { background-color: #f3f4ee; } /* สีพื้นหลังหลัก (เบจ) */
+        .bg-card { background-color: #e2ede7; } /* สีพื้นหลังการ์ดรายการ (เขียวอ่อน) */
+        .bg-price { background-color: #b3d4c4; } /* สีป้ายราคา (เขียวเข้มขึ้น) */
+        .bg-addon { background-color: #daf0e6; } /* สีพื้นหลังบริการเสริม */
+        .bg-footer { background-color: #8bb49e; } /* สีฟุตเตอร์ */
+        .text-dark { color: #1f2937; }
+        
+        /* ตกแต่งพื้นหลังเล็กน้อย (จุด/วงกลม) */
+        .bubble {
+            position: absolute;
+            border-radius: 50%;
+            border: 2px solid #b3d4c4;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body class="flex justify-center items-center min-h-screen py-8 antialiased selection:bg-[#8bb49e] selection:text-white">
+
+    <!-- Container หลัก -->
+    <main class="w-full max-w-lg bg-main rounded-3xl shadow-2xl overflow-hidden relative border border-gray-200">
+        
+        <!-- ของตกแต่งพื้นหลัง -->
+        <div class="bubble w-4 h-4 top-20 left-4" aria-hidden="true"></div>
+        <div class="bubble w-6 h-6 top-64 right-4" aria-hidden="true"></div>
+        <div class="bubble w-3 h-3 bottom-40 left-8" aria-hidden="true"></div>
+        <div class="bubble w-5 h-5 top-1/2 left-2" aria-hidden="true"></div>
+        
+        <!-- ส่วนหัว (Header) -->
+        <header class="text-center pt-10 pb-4 px-6 relative z-10">
+            <!-- โลโก้ -->
+            <div class="mx-auto w-24 h-24 bg-white rounded-full flex items-center justify-center shadow-sm border-2 border-[#b3d4c4] mb-3 transform transition-transform hover:scale-110 duration-300">
+                <span class="text-5xl" role="img" aria-label="Sneaker Icon">👟</span>
+            </div>
+            <h1 class="text-3xl font-bold text-dark tracking-wider">GERB</h1>
+            <h2 class="text-2xl font-bold text-dark mt-1">เติบ Sneaker&Cleaning</h2>
+            <p class="text-gray-700 font-medium mt-1 text-sm md:text-base">ศูนย์ดูแลสุขอนามัยรองเท้าครบวงจร</p>
+        </header>
+
+        <!-- รายการบริการ (Service List) -->
+        <section class="px-5 pb-2 flex flex-col gap-3 relative z-10" aria-label="รายการบริการหลัก">
+            
+            <!-- Item 1 -->
+            <article class="flex items-center bg-card rounded-full p-2 pr-4 shadow-sm border border-[#c6e0d3] transition-all duration-300 hover:shadow-md hover:-translate-y-1 cursor-default group">
+                <div class="w-14 h-14 md:w-16 md:h-16 bg-white rounded-full flex items-center justify-center text-3xl shrink-0 shadow-inner group-hover:scale-105 transition-transform">
+                    <span role="img" aria-label="Sandal">🩴</span>
+                </div>
+                <div class="ml-4 flex-1">
+                    <h3 class="font-bold text-dark text-base md:text-lg leading-tight">Sandal Spa:</h3>
+                    <p class="text-gray-600 text-xs md:text-sm leading-tight mt-0.5">รองเท้าแตะ / ฟองน้ำ (รับกลับไว)</p>
+                </div>
+                <div class="bg-price text-dark font-bold text-lg md:text-xl px-4 py-1.5 md:py-2 rounded-full shrink-0 shadow-sm min-w-[70px] text-center">
+                    59.-
+                </div>
+            </article>
+
+            <!-- Item 2 -->
+            <article class="flex items-center bg-card rounded-full p-2 pr-4 shadow-sm border border-[#c6e0d3] transition-all duration-300 hover:shadow-md hover:-translate-y-1 cursor-default group">
+                <div class="w-14 h-14 md:w-16 md:h-16 bg-white rounded-full flex items-center justify-center text-3xl shrink-0 shadow-inner group-hover:scale-105 transition-transform">
+                    <span role="img" aria-label="Sneaker">👟</span>
+                </div>
+                <div class="ml-4 flex-1">
+                    <h3 class="font-bold text-dark text-base md:text-lg leading-tight">Basic Clean:</h3>
+                    <p class="text-gray-600 text-xs md:text-sm leading-tight mt-0.5">นักเรียน / พละ <br class="md:hidden">(ขจัดฝุ่นดิน ซักเชือก)</p>
+                </div>
+                <div class="bg-price text-dark font-bold text-lg md:text-xl px-4 py-1.5 md:py-2 rounded-full shrink-0 shadow-sm min-w-[70px] text-center">
+                    120.-
+                </div>
+            </article>
+
+            <!-- Item 3 -->
+            <article class="flex items-center bg-card rounded-full p-2 pr-4 shadow-sm border border-[#c6e0d3] transition-all duration-300 hover:shadow-md hover:-translate-y-1 cursor-default group">
+                <div class="w-14 h-14 md:w-16 md:h-16 bg-white rounded-full flex items-center justify-center text-3xl shrink-0 shadow-inner group-hover:scale-105 transition-transform">
+                    <span role="img" aria-label="Skate Shoe">🛹</span>
+                </div>
+                <div class="ml-4 flex-1">
+                    <h3 class="font-bold text-dark text-base md:text-lg leading-tight">Standard Spa:</h3>
+                    <p class="text-gray-600 text-xs md:text-sm leading-tight mt-0.5">ผ้าใบทั่วไป (Vans, Converse)</p>
+                </div>
+                <div class="bg-price text-dark font-bold text-lg md:text-xl px-4 py-1.5 md:py-2 rounded-full shrink-0 shadow-sm min-w-[70px] text-center">
+                    199.-
+                </div>
+            </article>
+
+            <!-- Item 4 -->
+            <article class="flex items-center bg-card rounded-full p-2 pr-4 shadow-sm border border-[#c6e0d3] transition-all duration-300 hover:shadow-md hover:-translate-y-1 cursor-default group">
+                <div class="w-14 h-14 md:w-16 md:h-16 bg-white rounded-full flex items-center justify-center text-3xl shrink-0 shadow-inner group-hover:scale-105 transition-transform">
+                    <span role="img" aria-label="Running Shoe">🏃‍♂️</span>
+                </div>
+                <div class="ml-4 flex-1">
+                    <h3 class="font-bold text-dark text-base md:text-lg leading-tight">Premium Spa:</h3>
+                    <p class="text-gray-600 text-xs md:text-sm leading-tight mt-0.5">กีฬา / แฟชั่น (Nike, Boost) ถนอมวัสดุ</p>
+                </div>
+                <div class="bg-price text-dark font-bold text-lg md:text-xl px-4 py-1.5 md:py-2 rounded-full shrink-0 shadow-sm min-w-[70px] text-center">
+                    299.-
+                </div>
+            </article>
+
+            <!-- Item 5 -->
+            <article class="flex items-center bg-card rounded-full p-2 pr-4 shadow-sm border border-[#c6e0d3] transition-all duration-300 hover:shadow-md hover:-translate-y-1 cursor-default group">
+                <div class="w-14 h-14 md:w-16 md:h-16 bg-white rounded-full flex items-center justify-center text-3xl shrink-0 shadow-inner group-hover:scale-105 transition-transform">
+                    <span role="img" aria-label="Leather Shoe">👞</span>
+                </div>
+                <div class="ml-4 flex-1">
+                    <h3 class="font-bold text-dark text-base md:text-lg leading-tight">Specialist Spa:</h3>
+                    <p class="text-gray-600 text-xs md:text-sm leading-tight mt-0.5">หนังแท้ / หนังกลับ (Suede) บำรุงสี</p>
+                </div>
+                <div class="bg-price text-dark font-bold text-lg md:text-xl px-4 py-1.5 md:py-2 rounded-full shrink-0 shadow-sm min-w-[70px] text-center">
+                    399.-
+                </div>
+            </article>
+
+            <!-- Item 6 -->
+            <article class="flex items-center bg-card rounded-full p-2 pr-4 shadow-sm border border-[#c6e0d3] transition-all duration-300 hover:shadow-md hover:-translate-y-1 cursor-default group">
+                <div class="w-14 h-14 md:w-16 md:h-16 bg-white rounded-full flex items-center justify-center text-3xl shrink-0 shadow-inner group-hover:scale-105 transition-transform">
+                    <span role="img" aria-label="Luxury Bag/Shoe">💼</span>
+                </div>
+                <div class="ml-4 flex-1">
+                    <h3 class="font-bold text-dark text-base md:text-lg leading-tight">Luxury Spa:</h3>
+                    <p class="text-gray-600 text-xs md:text-sm leading-tight mt-0.5">แบรนด์เนม (Gucci, Dior) ดูแลระดับพรีเมี่ยม</p>
+                </div>
+                <div class="bg-price text-dark font-bold text-lg md:text-xl px-4 py-1.5 md:py-2 rounded-full shrink-0 shadow-sm min-w-[70px] text-center">
+                    699.-
+                </div>
+            </article>
+
+        </section>
+
+        <!-- บริการเสริม (Add-on) -->
+        <section class="mx-5 mb-6 bg-addon border-2 border-[#b5d6c8] rounded-2xl p-4 pt-7 relative mt-8 z-10 shadow-sm transition-all duration-300 hover:shadow-md" aria-label="บริการเสริมพิเศษ">
+            <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-[#b5d6c8] px-5 py-1.5 rounded-full font-bold text-dark shadow-md flex items-center gap-1 whitespace-nowrap text-sm md:text-base border-2 border-white">
+                🔥 บริการเสริมพิเศษ (Add-on) 🔥
+            </div>
+            
+            <div class="grid grid-cols-3 gap-2 text-center mt-1">
+                <!-- Add-on 1 -->
+                <div class="flex flex-col items-center group cursor-default">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-white rounded-xl flex items-center justify-center text-2xl shadow-sm border border-gray-100 mb-2 group-hover:scale-110 group-hover:bg-[#f3f4ee] transition-all">
+                        <span role="img" aria-label="Sun UV">☀️</span>
+                    </div>
+                    <p class="text-xs md:text-sm font-bold text-dark leading-tight">อบโอโซน + UV</p>
+                    <p class="text-[10px] md:text-xs text-gray-600 leading-tight mt-0.5">ฆ่าเชื้อรา อับชื้น</p>
+                    <p class="text-xs md:text-sm font-bold mt-1 text-emerald-700">(+50.-)</p>
+                </div>
+                
+                <!-- Add-on 2 -->
+                 <div class="flex flex-col items-center border-l border-r border-[#b5d6c8] px-1 group cursor-default">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-white rounded-xl flex items-center justify-center text-2xl shadow-sm border border-gray-100 mb-2 group-hover:scale-110 group-hover:bg-[#f3f4ee] transition-all">
+                        <span role="img" aria-label="Water Spray">💦</span>
+                    </div>
+                    <p class="text-xs md:text-sm font-bold text-dark leading-tight">พ่นกันน้ำสเปรย์นาโน</p>
+                    <p class="text-[10px] md:text-xs text-gray-600 leading-tight mt-0.5">ป้องกันคราบสกปรก</p>
+                    <p class="text-xs md:text-sm font-bold mt-1 text-emerald-700">(+150.-)</p>
+                </div>
+                
+                <!-- Add-on 3 -->
+                <div class="flex flex-col items-center group cursor-default">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-white rounded-xl flex items-center justify-center text-2xl shadow-sm border border-gray-100 mb-2 group-hover:scale-110 group-hover:bg-[#f3f4ee] transition-all">
+                        <span role="img" aria-label="Sparkles">✨</span>
+                    </div>
+                    <p class="text-xs md:text-sm font-bold text-dark leading-tight">แก้ยางเหลือง</p>
+                    <p class="text-[10px] md:text-xs text-gray-600 leading-tight mt-0.5">ฟื้นฟูให้ขาวเหมือนใหม่</p>
+                    <p class="text-xs md:text-sm font-bold mt-1 text-emerald-700">(+200.-)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ฟุตเตอร์ (Footer) -->
+        <footer class="bg-footer px-4 py-5 mt-2 rounded-b-3xl relative z-10">
+            <div class="text-center font-bold text-gray-900 text-lg mb-3 flex justify-center items-center gap-2">
+                <i class="fas fa-phone-alt animate-bounce" aria-hidden="true"></i> ติดต่อสอบถาม / ประเมินราคาฟรี
+            </div>
+            <div class="flex justify-center flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-gray-900">
+                <a href="#" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 hover:text-white hover:scale-105 transition-all">
+                    <i class="fab fa-facebook text-lg" aria-hidden="true"></i> เกิบ Sneaker&Cleaning
+                </a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 hover:text-white hover:scale-105 transition-all">
+                    <i class="fab fa-instagram text-lg" aria-hidden="true"></i> เกิบ Sneaker&Cleaning
+                </a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 hover:text-white hover:scale-105 transition-all">
+                    <i class="fab fa-line text-lg" aria-hidden="true"></i> @เกิบ Sneaker&Cleaning
+                </a>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>
